@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fecha_actualizacion": "2026-12-04",
+    "fecha_actualizacion": "2026-12-05",
     "fuente": "Banco Central de Reserva del Perú (BCRPData) - Actualizado Automático",
     "series": {
       "tipo_cambio": "PD04638PD",
@@ -15,19 +15,19 @@
   },
   "indicadores_actuales": {
     "tipo_cambio": {
-      "valor": 3.47342857142857,
+      "valor": 3.474,
       "cambio_porcentaje": 0,
       "tendencia": "estable",
       "fecha": "2026-12-04"
     },
     "inflacion": {
-      "valor": 5.25100548299322,
+      "valor": 6.27143253602757,
       "cambio_porcentaje": 0.05,
       "tendencia": "monitoreo",
       "fecha": "2026-12-04"
     },
     "rin": {
-      "valor": 100541.67664624,
+      "valor": 99478.42183928,
       "cambio_anual_m": 1280,
       "meta_seguridad_pbi": 27.5,
       "fecha": "2026-12-04"
@@ -64,12 +64,12 @@
       "fecha": "2026-12-04"
     },
     "indice_fortaleza": {
-      "score": 84,
+      "score": 80,
       "estado": "Estabilidad Sostenida",
       "color": "blue",
       "pilares": {
         "reservas_pts": 30,
-        "inflacion_pts": 9,
+        "inflacion_pts": 5,
         "riesgo_soberano_pts": 25,
         "politica_commodities_pts": 20
       },
@@ -1346,7 +1346,7 @@
       "cobre": 652.3,
       "oro": 3946.3,
       "riesgo_pais": 106,
-      "inflacion": 5.25100548299322,
+      "inflacion": 6.27143253602757,
       "intervencion": 0
     },
     {
@@ -1358,7 +1358,7 @@
       "cobre": 640,
       "oro": 3929.7,
       "riesgo_pais": 106,
-      "inflacion": 5.25100548299322,
+      "inflacion": 6.27143253602757,
       "intervencion": 0
     },
     {
@@ -1370,7 +1370,7 @@
       "cobre": 644.1,
       "oro": 4060.7,
       "riesgo_pais": 106,
-      "inflacion": 5.25100548299322,
+      "inflacion": 6.27143253602757,
       "intervencion": 60
     },
     {
@@ -1382,7 +1382,7 @@
       "cobre": 640,
       "oro": 4088,
       "riesgo_pais": 106,
-      "inflacion": 5.25100548299322,
+      "inflacion": 6.27143253602757,
       "intervencion": 0
     },
     {
@@ -1394,7 +1394,7 @@
       "cobre": 633,
       "oro": 4070.8,
       "riesgo_pais": 106,
-      "inflacion": 5.25100548299322,
+      "inflacion": 6.27143253602757,
       "intervencion": 0
     },
     {
@@ -1406,7 +1406,7 @@
       "cobre": 636.4,
       "oro": 4139.8,
       "riesgo_pais": 106,
-      "inflacion": 5.25100548299322,
+      "inflacion": 6.27143253602757,
       "intervencion": 60
     },
     {
@@ -1418,7 +1418,7 @@
       "cobre": 634.7,
       "oro": 4032.8,
       "riesgo_pais": 106,
-      "inflacion": 5.25100548299322,
+      "inflacion": 6.27143253602757,
       "intervencion": 0
     },
     {
@@ -1430,7 +1430,7 @@
       "cobre": 629.4,
       "oro": 3987.9,
       "riesgo_pais": 106,
-      "inflacion": 5.25100548299322,
+      "inflacion": 6.27143253602757,
       "intervencion": 0
     },
     {
@@ -1442,7 +1442,7 @@
       "cobre": 622,
       "oro": 3877.1,
       "riesgo_pais": 106,
-      "inflacion": 5.25100548299322,
+      "inflacion": 6.27143253602757,
       "intervencion": 0
     },
     {
@@ -1454,7 +1454,7 @@
       "cobre": 617.3,
       "oro": 3884.5,
       "riesgo_pais": 106,
-      "inflacion": 5.25100548299322,
+      "inflacion": 6.27143253602757,
       "intervencion": 0
     },
     {
@@ -1466,7 +1466,7 @@
       "cobre": 606.7,
       "oro": 3856.5,
       "riesgo_pais": 106,
-      "inflacion": 5.25100548299322,
+      "inflacion": 6.27143253602757,
       "intervencion": 0
     },
     {
@@ -1478,7 +1478,7 @@
       "cobre": 599.9,
       "oro": 3849.6,
       "riesgo_pais": 106,
-      "inflacion": 5.25100548299322,
+      "inflacion": 6.27143253602757,
       "intervencion": 0
     },
     {
@@ -1490,7 +1490,7 @@
       "cobre": 578.3,
       "oro": 3725.4,
       "riesgo_pais": 106,
-      "inflacion": 5.25100548299322,
+      "inflacion": 6.27143253602757,
       "intervencion": -80
     },
     {
@@ -1502,7 +1502,7 @@
       "cobre": 570.2,
       "oro": 3625.5,
       "riesgo_pais": 106,
-      "inflacion": 5.25100548299322,
+      "inflacion": 6.27143253602757,
       "intervencion": 0
     },
     {
@@ -1514,7 +1514,7 @@
       "cobre": 554.8,
       "oro": 3538.5,
       "riesgo_pais": 106,
-      "inflacion": 5.25100548299322,
+      "inflacion": 6.27143253602757,
       "intervencion": -80
     },
     {
@@ -1526,7 +1526,7 @@
       "cobre": 551.8,
       "oro": 3634.6,
       "riesgo_pais": 106,
-      "inflacion": 5.25100548299322,
+      "inflacion": 6.27143253602757,
       "intervencion": 0
     },
     {
@@ -1538,7 +1538,7 @@
       "cobre": 545.9,
       "oro": 3556.8,
       "riesgo_pais": 106,
-      "inflacion": 5.25100548299322,
+      "inflacion": 6.27143253602757,
       "intervencion": -80
     },
     {
@@ -1550,7 +1550,7 @@
       "cobre": 530.8,
       "oro": 3587.2,
       "riesgo_pais": 106,
-      "inflacion": 5.25100548299322,
+      "inflacion": 6.27143253602757,
       "intervencion": -80
     },
     {
@@ -1562,7 +1562,7 @@
       "cobre": 542.7,
       "oro": 3566.8,
       "riesgo_pais": 106,
-      "inflacion": 5.25100548299322,
+      "inflacion": 6.27143253602757,
       "intervencion": 0
     },
     {
@@ -1574,7 +1574,7 @@
       "cobre": 558.4,
       "oro": 3653.5,
       "riesgo_pais": 106,
-      "inflacion": 5.25100548299322,
+      "inflacion": 6.27143253602757,
       "intervencion": 0
     },
     {
@@ -1586,7 +1586,7 @@
       "cobre": 552.3,
       "oro": 3626.5,
       "riesgo_pais": 106,
-      "inflacion": 5.25100548299322,
+      "inflacion": 6.27143253602757,
       "intervencion": 0
     },
     {
@@ -1598,7 +1598,7 @@
       "cobre": 557.6,
       "oro": 3607.3,
       "riesgo_pais": 106,
-      "inflacion": 5.25100548299322,
+      "inflacion": 6.27143253602757,
       "intervencion": 0
     },
     {
@@ -1610,31 +1610,31 @@
       "cobre": 557.8,
       "oro": 3658.3,
       "riesgo_pais": 106,
-      "inflacion": 5.25100548299322,
+      "inflacion": 6.27143253602757,
       "intervencion": 0
     },
     {
       "fecha": "2026-12-03",
-      "tipo_cambio": 3.47342857142857,
-      "rin": 100541.67664624,
+      "tipo_cambio": 3.474,
+      "rin": 99478.42183928,
       "tasa_bcrp": 4.5,
       "tasa_usd": 4,
       "cobre": 557.8,
       "oro": 3658.3,
       "riesgo_pais": 106,
-      "inflacion": 5.25100548299322,
+      "inflacion": 6.27143253602757,
       "intervencion": 0
     },
     {
       "fecha": "2026-12-04",
-      "tipo_cambio": 3.47342857142857,
-      "rin": 100541.67664624,
+      "tipo_cambio": 3.474,
+      "rin": 99478.42183928,
       "tasa_bcrp": 4.5,
       "tasa_usd": 4,
       "cobre": 557.8,
       "oro": 3658.3,
       "riesgo_pais": 106,
-      "inflacion": 5.25100548299322,
+      "inflacion": 6.27143253602757,
       "intervencion": 0
     }
   ],
