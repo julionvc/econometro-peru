@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fecha_actualizacion": "2026-12-09",
+    "fecha_actualizacion": "2026-12-10",
     "fuente": "Banco Central de Reserva del Perú (BCRPData) - Actualizado Automático",
     "series": {
       "tipo_cambio": "PD04638PD",
@@ -18,19 +18,19 @@
       "valor": 3.47671428571429,
       "cambio_porcentaje": 0,
       "tendencia": "estable",
-      "fecha": "2026-12-09"
+      "fecha": "2026-12-10"
     },
     "inflacion": {
       "valor": 6.27143253602757,
       "cambio_porcentaje": 0.05,
       "tendencia": "monitoreo",
-      "fecha": "2026-12-09"
+      "fecha": "2026-12-10"
     },
     "rin": {
       "valor": 99577.49321978,
       "cambio_anual_m": 1280,
       "meta_seguridad_pbi": 27.5,
-      "fecha": "2026-12-09"
+      "fecha": "2026-12-10"
     },
     "deuda_publica": {
       "valor": 32.8,
@@ -42,26 +42,26 @@
       "valor": 106,
       "cambio_bps": 0,
       "promedio_latam": 320,
-      "fecha": "2026-12-09"
+      "fecha": "2026-12-10"
     },
     "tasa_interes_bcrp": {
       "valor": 4.5,
       "tasa_usd": 4,
       "diferencial_carry": 0.5,
       "descripcion": "Premio positivo por mantener Soles (Carry Trade)",
-      "fecha": "2026-12-09"
+      "fecha": "2026-12-10"
     },
     "cobre_precio": {
       "valor": 549.1,
       "unidad": "cUS$/lb",
       "cambio_porcentaje": 0,
-      "fecha": "2026-12-09"
+      "fecha": "2026-12-10"
     },
     "oro_precio": {
       "valor": 3794.9,
       "unidad": "US$/oz",
       "cambio_porcentaje": 0,
-      "fecha": "2026-12-09"
+      "fecha": "2026-12-10"
     },
     "indice_fortaleza": {
       "score": 80,
@@ -73,7 +73,7 @@
         "riesgo_soberano_pts": 25,
         "politica_commodities_pts": 20
       },
-      "fecha": "2026-12-09"
+      "fecha": "2026-12-10"
     }
   },
   "historico": [
@@ -342,18 +342,6 @@
       "intervencion": 0
     },
     {
-      "fecha": "2026-06-12",
-      "tipo_cambio": 3.38835714285714,
-      "rin": 98733.05275431,
-      "tasa_bcrp": 4.25,
-      "tasa_usd": 3.75,
-      "cobre": 617,
-      "oro": 4219.3,
-      "riesgo_pais": 107,
-      "inflacion": 4.00890965651766,
-      "intervencion": 60
-    },
-    {
       "fecha": "2026-06-15",
       "tipo_cambio": 3.38321428571429,
       "rin": 98587.96165881,
@@ -363,7 +351,7 @@
       "oro": 4311.7,
       "riesgo_pais": 104,
       "inflacion": 4.00890965651766,
-      "intervencion": 0
+      "intervencion": 60
     },
     {
       "fecha": "2026-06-16",
@@ -1615,6 +1603,18 @@
     },
     {
       "fecha": "2026-12-09",
+      "tipo_cambio": 3.47671428571429,
+      "rin": 99577.49321978,
+      "tasa_bcrp": 4.5,
+      "tasa_usd": 4,
+      "cobre": 549.1,
+      "oro": 3794.9,
+      "riesgo_pais": 106,
+      "inflacion": 6.27143253602757,
+      "intervencion": 0
+    },
+    {
+      "fecha": "2026-12-10",
       "tipo_cambio": 3.47671428571429,
       "rin": 99577.49321978,
       "tasa_bcrp": 4.5,
