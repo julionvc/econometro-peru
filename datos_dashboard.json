@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fecha_actualizacion": "2026-12-17",
+    "fecha_actualizacion": "2026-12-18",
     "fuente": "Banco Central de Reserva del Perú (BCRPData) - Actualizado Automático",
     "series": {
       "tipo_cambio": "PD04638PD",
@@ -15,22 +15,22 @@
   },
   "indicadores_actuales": {
     "tipo_cambio": {
-      "valor": 3.477,
+      "valor": 3.47628571428571,
       "cambio_porcentaje": 0,
       "tendencia": "estable",
-      "fecha": "2026-12-17"
+      "fecha": "2026-12-18"
     },
     "inflacion": {
       "valor": 6.27143253602757,
       "cambio_porcentaje": 0.05,
       "tendencia": "monitoreo",
-      "fecha": "2026-12-17"
+      "fecha": "2026-12-18"
     },
     "rin": {
-      "valor": 100890.8157572,
+      "valor": 100672.37134187,
       "cambio_anual_m": 1280,
       "meta_seguridad_pbi": 27.5,
-      "fecha": "2026-12-17"
+      "fecha": "2026-12-18"
     },
     "deuda_publica": {
       "valor": 32.8,
@@ -42,38 +42,38 @@
       "valor": 106,
       "cambio_bps": 0,
       "promedio_latam": 320,
-      "fecha": "2026-12-17"
+      "fecha": "2026-12-18"
     },
     "tasa_interes_bcrp": {
       "valor": 4.5,
-      "tasa_usd": 4,
-      "diferencial_carry": 0.5,
+      "tasa_usd": 4.25,
+      "diferencial_carry": 0.25,
       "descripcion": "Premio positivo por mantener Soles (Carry Trade)",
-      "fecha": "2026-12-17"
+      "fecha": "2026-12-18"
     },
     "cobre_precio": {
-      "valor": 530.5,
+      "valor": 527.8,
       "unidad": "cUS$/lb",
       "cambio_porcentaje": 0,
-      "fecha": "2026-12-17"
+      "fecha": "2026-12-18"
     },
     "oro_precio": {
-      "valor": 3665.2,
+      "valor": 3656.8,
       "unidad": "US$/oz",
       "cambio_porcentaje": 0,
-      "fecha": "2026-12-17"
+      "fecha": "2026-12-18"
     },
     "indice_fortaleza": {
-      "score": 80,
+      "score": 78,
       "estado": "Estabilidad Sostenida",
       "color": "blue",
       "pilares": {
         "reservas_pts": 30,
         "inflacion_pts": 5,
         "riesgo_soberano_pts": 25,
-        "politica_commodities_pts": 20
+        "politica_commodities_pts": 18
       },
-      "fecha": "2026-12-17"
+      "fecha": "2026-12-18"
     }
   },
   "historico": [
@@ -1558,7 +1558,7 @@
       "tipo_cambio": 3.47642857142857,
       "rin": 99763.05197208,
       "tasa_bcrp": 4.5,
-      "tasa_usd": 4,
+      "tasa_usd": 4.25,
       "cobre": 556.6,
       "oro": 3683.6,
       "riesgo_pais": 106,
@@ -1570,7 +1570,7 @@
       "tipo_cambio": 3.46535714285714,
       "rin": 100493.95608258,
       "tasa_bcrp": 4.5,
-      "tasa_usd": 4,
+      "tasa_usd": 4.25,
       "cobre": 544.6,
       "oro": 3730.9,
       "riesgo_pais": 106,
@@ -1582,7 +1582,7 @@
       "tipo_cambio": 3.47342857142857,
       "rin": 100890.8157572,
       "tasa_bcrp": 4.5,
-      "tasa_usd": 4,
+      "tasa_usd": 4.25,
       "cobre": 530.5,
       "oro": 3665.2,
       "riesgo_pais": 106,
@@ -1592,9 +1592,9 @@
     {
       "fecha": "2026-12-15",
       "tipo_cambio": 3.477,
-      "rin": 100890.8157572,
+      "rin": 100567.09830724,
       "tasa_bcrp": 4.5,
-      "tasa_usd": 4,
+      "tasa_usd": 4.25,
       "cobre": 530.5,
       "oro": 3665.2,
       "riesgo_pais": 106,
@@ -1603,24 +1603,36 @@
     },
     {
       "fecha": "2026-12-16",
-      "tipo_cambio": 3.477,
-      "rin": 100890.8157572,
+      "tipo_cambio": 3.47628571428571,
+      "rin": 100672.37134187,
       "tasa_bcrp": 4.5,
-      "tasa_usd": 4,
-      "cobre": 530.5,
-      "oro": 3665.2,
+      "tasa_usd": 4.25,
+      "cobre": 527.8,
+      "oro": 3656.8,
       "riesgo_pais": 106,
       "inflacion": 6.27143253602757,
       "intervencion": 0
     },
     {
       "fecha": "2026-12-17",
-      "tipo_cambio": 3.477,
-      "rin": 100890.8157572,
+      "tipo_cambio": 3.47628571428571,
+      "rin": 100672.37134187,
       "tasa_bcrp": 4.5,
-      "tasa_usd": 4,
-      "cobre": 530.5,
-      "oro": 3665.2,
+      "tasa_usd": 4.25,
+      "cobre": 527.8,
+      "oro": 3656.8,
+      "riesgo_pais": 106,
+      "inflacion": 6.27143253602757,
+      "intervencion": 0
+    },
+    {
+      "fecha": "2026-12-18",
+      "tipo_cambio": 3.47628571428571,
+      "rin": 100672.37134187,
+      "tasa_bcrp": 4.5,
+      "tasa_usd": 4.25,
+      "cobre": 527.8,
+      "oro": 3656.8,
       "riesgo_pais": 106,
       "inflacion": 6.27143253602757,
       "intervencion": 0
