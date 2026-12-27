@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fecha_actualizacion": "2026-12-26",
+    "fecha_actualizacion": "2026-12-27",
     "fuente": "Banco Central de Reserva del Perú (BCRPData) - Actualizado Automático",
     "series": {
       "tipo_cambio": "PD04638PD",
@@ -339,18 +339,6 @@
       "oro": 4157.4,
       "riesgo_pais": 107,
       "inflacion": 6.27143253602757,
-      "intervencion": 0
-    },
-    {
-      "fecha": "2026-06-29",
-      "tipo_cambio": 3.432,
-      "rin": 92179.51353365,
-      "tasa_bcrp": 4.25,
-      "tasa_usd": 4,
-      "cobre": 603.4,
-      "oro": 4015.9,
-      "riesgo_pais": 118,
-      "inflacion": 4.00890965651766,
       "intervencion": 0
     },
     {
